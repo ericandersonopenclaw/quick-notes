@@ -1,0 +1,15 @@
+{
+  "name": "quick-notes",
+  "version": "0.1.0",
+  "description": "A simple CLI for managing markdown notes",
+  "bin": {
+    "notes": "./notes.js"
+  },
+  "main": "notes.js",
+  "keywords": ["notes", "cli", "markdown", "productivity"],
+  "author": "Eric Anderson 🦞",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14"
+  }
+}
